@@ -4,6 +4,7 @@
 #include "Podcast.h"
 #include "Song.h"
 #include "LinkedList.h"
+#include <limits>
 
 // Utility function to safely get string input
 std::string getLineInput(const std::string& prompt) {
@@ -29,7 +30,7 @@ int getIntInput(const std::string& prompt) {
 
 // === 6. Main Program Loop ===
 int main() {
-    LinkedList myPlaylist;
+    LinkedList<Media*> myPlaylist;
     int choice = 0;
 
     std::cout << "Welcome to the Playlist Manager Starter Program (Polymorphic Edition)!" << std::endl;
