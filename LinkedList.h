@@ -55,7 +55,7 @@ public:
     }
 
     // Insertion: Adds a new Media pointer to the end of the list.
-    void insert(Media* newMedia) { //                changed Media* to T might be a mistake
+    void insert(Media* newMedia) {
         Node<T>* newNode = new Node<T>(newMedia);
 
         if (head == nullptr) {
